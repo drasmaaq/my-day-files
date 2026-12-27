@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<!-- The study code stays on the phone: it is in the part of the link after #, which browsers do not send to the website.
+     The next line stops this page from loading anything or sending anything anywhere. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>My Day: join the study</title>
+<style>
+  :root { --ink:#0b2a4a; --soft:#41566b; --line:#b8c7d6; --back:#f4f7fa; --card:#fff; --main:#0b2a4a; --mark:#f28a2e }
+  * { box-sizing:border-box }
+  html { -webkit-text-size-adjust:100% }
+  body { margin:0; background:var(--back); color:var(--ink); font:1.25rem/1.55 system-ui,Roboto,"Segoe UI",sans-serif }
+  main { max-width:36rem; margin:0 auto; padding:1.5rem 1.1rem 4rem }
+  h1 { font-size:1.9rem; line-height:1.2; margin:0 0 .5rem }
+  h2 { font-size:1.45rem; line-height:1.25; margin:0 0 .6rem }
+  p { margin:.6rem 0 }
+  ol { margin:.6rem 0; padding-left:1.6rem } li { margin:.45rem 0; padding-left:.2rem }
+  section { background:var(--card); border:1px solid var(--line); border-radius:.8rem; padding:1.2rem 1.1rem 1.3rem; margin-top:1.2rem }
+  .button { display:flex; align-items:center; justify-content:center; width:100%; min-height:4rem; margin:1rem 0 .4rem; padding:.7rem 1rem;
+    font:inherit; font-size:1.35rem; font-weight:700; text-align:center; text-decoration:none; color:#fff; background:var(--main); border:3px solid var(--main); border-radius:.8rem; cursor:pointer }
+  .button.second { background:#fff; color:var(--main); font-size:1.2rem; min-height:3.5rem }
+  .notice { border:3px solid var(--mark) }
+  .code { font:700 1.3rem/1.5 ui-monospace,"Roboto Mono",Consolas,monospace; overflow-wrap:anywhere }
+  details { border-top:1px solid var(--line) } details:last-of-type { border-bottom:1px solid var(--line) }
+  summary { min-height:3.5rem; padding:.9rem 0; font-weight:600; cursor:pointer }
+  details > :last-child { margin-bottom:1.2rem }
+  :focus-visible { outline:4px solid var(--mark); outline-offset:3px }
+  [hidden] { display:none !important }
+  @media (prefers-color-scheme:dark) {
+    :root { --ink:#eef4fa; --line:#4a6075; --back:#0c1722; --card:#14222f; --main:#cfe3f7 }
+    .button { color:#0b2a4a } .button.second { background:transparent; color:var(--main) }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Join the My Day study</h1>
+  <p>There are two steps. Take your time. You can stop and come back to this page whenever you like.</p>
+
+  <section id="noCode" class="notice" role="status" hidden>
+    <h2>Please open your own link</h2>
+    <p>Your study code is not in this link. Open the email from the research team again and tap the link in it.</p>
+  </section>
+
+  <section id="otherDevice" class="notice" role="status" hidden>
+    <h2>Please use your Android phone</h2>
+    <p>The app works only on Android phones. It does not work on an iPhone, a tablet or a computer.</p>
+    <p>Open the same email on your Android phone and tap the link there.</p>
+  </section>
+
+  <section id="notInstalled" class="notice" role="status" tabindex="-1" hidden>
+    <h2>The app is not on this phone yet</h2>
+    <p>Please do step 1 first. Then come back and do step 2.</p>
+  </section>
+
+  <section aria-labelledby="s1">
+    <h2 id="s1">Step 1. Install the app</h2>
+    <p>Use Wi-Fi if you can.</p>
+    <!-- The testing link from Google Play. Change it here if the study moves to another testing track. -->
+    <a class="button" id="install" href="https://play.google.com/apps/internaltest/4701707253393569303">1. Install the app</a>
+    <p>Google opens. There:</p>
+    <ol>
+      <li>Accept the invitation to test the app.</li>
+      <li>Tap the link to download the app.</li>
+      <li>Tap <strong>Install</strong> and wait until it is done.</li>
+      <li><strong>Come back to this page.</strong> The link in the email brings you here again. You do not need to tap Open in Google Play.</li>
+    </ol>
+    <p>Google may show the words “test” or “unreviewed”. That is expected, because the app is made for a study.</p>
+  </section>
+
+  <section aria-labelledby="s2">
+    <h2 id="s2">Step 2. Open your study</h2>
+    <a class="button" id="open" href="#">2. Open my study</a>
+    <p>The My Day app opens and shows you what to do, one page at a time. It asks for your agreement before anything is sent.</p>
+    <p>After that, the app downloads one large file over Wi-Fi. This happens once. You can use your phone for other things meanwhile.</p>
+  </section>
+
+  <section aria-labelledby="s3">
+    <h2 id="s3">If something does not work</h2>
+    <p>Tap the line that fits. You can also ask someone you trust to look at this page with you.</p>
+
+    <details>
+      <summary>Google says the app is not available, or not found</summary>
+      <p>Google Play is probably using another Google account. It must be the account whose email address you gave to the research team.</p>
+      <ol>
+        <li>Open the Play Store app.</li>
+        <li>Tap the round picture or letter at the top right.</li>
+        <li>Tap your name and choose the right account.</li>
+        <li>Come back here and tap <strong>1. Install the app</strong>.</li>
+      </ol>
+      <p>If the account is right, wait an hour and try once more. A new invitation can take a while to work.</p>
+    </details>
+
+    <details>
+      <summary>Google says my phone is not compatible</summary>
+      <p>The app cannot run on this phone. You do not need to do anything else on it. Please reply to the research team's email and say so.</p>
+    </details>
+
+    <details>
+      <summary>“Open my study” does nothing</summary>
+      <ol>
+        <li>Tap <strong>Copy my study code</strong> below.</li>
+        <li>Open the My Day app from your phone's list of apps.</li>
+        <li>Choose <strong>Use my study code</strong>. If you do not see it, open Settings in the app, then <strong>Taking part in the study</strong>.</li>
+        <li>Press and hold the empty box, tap <strong>Paste</strong>, then <strong>Continue</strong>.</li>
+      </ol>
+    </details>
+
+    <details>
+      <summary>There is not enough space on my phone</summary>
+      <p>The app needs 1.5 GB of free space. Delete old videos, or apps you no longer use. Then try again.</p>
+    </details>
+
+    <details>
+      <summary>I have no Wi-Fi at the moment</summary>
+      <p>You can do both steps later. If you have joined already, the large file waits and downloads by itself when your phone is on Wi-Fi.</p>
+    </details>
+
+    <details>
+      <summary>Something else, or I would rather not go on</summary>
+      <p>Reply to the email that brought you here. Say what you see on the screen, or send a photo of it. An answer may take a few days.</p>
+      <p>You can stop at any time, without giving a reason. If you stop here, nothing has been sent from the app.</p>
+    </details>
+
+    <div id="codeBox" hidden>
+      <p style="margin-top:1.4rem">Your study code. Please keep it to yourself.</p>
+      <p class="code" id="code"></p>
+      <button class="button second" id="copy" type="button">Copy my study code</button>
+      <p id="copied" role="status"></p>
+    </div>
+  </section>
+</main>
+<script>
+'use strict'
+const $ = id => document.getElementById(id)
+const APP = 'com.mcicogsupport'
+const CODE = /^(?:P|CARE|TEST)\d\d(?:-[0-9A-Z]{4}){3}$/
+
+function show() {
+  // #c=CODE, with &s=… if the storage gives each person an upload permission.
+  const part = new URLSearchParams(location.hash.slice(1).replace(/\+/g, '%2B'))
+  const code = (part.get('c') || '').toUpperCase(), good = CODE.test(code), access = part.get('s')
+  const android = /Android/i.test(navigator.userAgent)
+  const query = 'c=' + code + (access ? '&s=' + encodeURIComponent(access) : '')
+
+  $('noCode').hidden = good
+  $('otherDevice').hidden = android
+  $('codeBox').hidden = !good
+  $('code').textContent = good ? code : ''
+  $('open').hidden = !good
+  // Android opens the app. If the app is not installed, the phone comes back here with first=1.
+  const back = location.href.split('#')[0] + '#' + query + '&first=1'
+  $('open').href = good
+    ? `intent://join?${query}#Intent;scheme=mydaystudy;package=${APP};S.browser_fallback_url=${encodeURIComponent(back)};end` : '#'
+  $('notInstalled').hidden = !(good && android && part.get('first') === '1')
+  if (!$('notInstalled').hidden) { $('notInstalled').scrollIntoView({ block: 'start' }); $('notInstalled').focus({ preventScroll: true }) }
+}
+$('copy').onclick = async () => {
+  let done = true
+  try { await navigator.clipboard.writeText($('code').textContent) } catch {
+    const all = document.createRange(); all.selectNodeContents($('code'))
+    getSelection().removeAllRanges(); getSelection().addRange(all); done = document.execCommand('copy')
+  }
+  $('copied').textContent = done ? 'Copied. Now open the My Day app.' : 'Please press and hold the code above, then tap Copy.'
+}
+addEventListener('hashchange', show)
+show()
+</script>
+</body>
+</html>
